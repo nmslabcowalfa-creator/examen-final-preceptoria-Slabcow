@@ -25,25 +25,18 @@ En 2021, una nota periodística recogió que el ministro de Educación de Mision
 
 El preceptor integra el personal escolar, y las normas citadas imponen el deber de actuar al personal en general. Su función concreta (observar, registrar, informar a directivos, acompañar) debe tomarse del texto completo de la Res. 4079/15 y del reglamento institucional.
 
-No confirmado en esta búsqueda:
-
-Ley 26.061: no obtuve su texto.
-
-Decreto 1165/2021: no obtuve su contenido.
-
-Res. MECyT 257/23: no obtuve su contenido.
-
 Fuentes consultadas
 
-Ley 26.892 – SAIJ
+Ley 26.892 (SAIJ): https://www.saij.gob.ar/legislacion/ley-nacional-26892-ley_anti_bullying_en.htm
 
-Convivencia y abordaje de los conflictos en las escuelas – Congreso de la Nación
+Convivencia y abordaje de los conflictos en las escuelas (Congreso de la Nación): https://chicos.congreso.gob.ar/public/materiales/secundario/convivencia_conflictos_escuelas.pdf
 
-Ley VI-N.º 250 – Digesto de Misiones
+Ley VI-N.º 250 (Digesto de Misiones): http://digestomisiones.gob.ar/archivospdf/1688668838_Ley%20VI%20-%20N%C2%B0%20250.pdf
 
-Resolución 4079 (copia en PDF)
+Resolución 4079 (copia en PDF): https://www.fayd.unam.edu.ar/sites/default/files/page/attach/Resolucio%CC%81n%204079.pdf
 
-Primera Edición: 0800 para denunciar violencia escolar en Misiones (2021)
+Primera Edición, 0800 para denunciar violencia escolar en Misiones: https://www.primeraedicion.com.ar/nota/100526969/misiones-contara-con-un-0800-para-denunciar-casos-de-violencia-escolar/
+
 ## Búsqueda 2
 - **Pregunta que hice:**
 - ¿Cuáles son las principales características, señales de alerta y formas de abordaje escolar de las situaciones de burlas, hostigamiento y ciberacoso entre adolescentes en grupos de mensajería?
@@ -86,23 +79,24 @@ Un dato de la nota de Infobae (6/12/2026) es que casi uno de cada cinco adolesce
 
 Fuentes consultadas
 
-UNICEF Argentina – Cuando las pantallas hablan
+UNICEF Argentina, Cuando las pantallas hablan: https://www.unicef.org/argentina/media/28946/file/Cuando%20las%20pantallas%20hablan.pdf
 
-UNICEF – Ciberacoso: qué es y cómo detenerlo
+UNICEF, Ciberacoso: qué es y cómo detenerlo: https://www.unicef.org/lac/ciberacoso-que-es-y-como-detenerlo
 
-UNICEF – Guía para padres y madres en 9 pasos
+UNICEF, guía para padres y madres en 9 pasos: https://www.unicef.org/lac/crianza/seguridad-proteccion/es-ciberacoso-detenerlo-guia-padres-madres-herramientas
 
-UNICEF – Acoso escolar
+UNICEF, Acoso escolar: https://www.unicef.org/parenting/es/cuidado-infantil/acoso-escolar
 
-UNICEF – Cómo hablar de ciberacoso con tus hijos
+UNICEF, Cómo hablar de ciberacoso con tus hijos: https://www.unicef.org/parenting/es/cuidado-infantil/como-hablar-de-ciberacoso-con-tus-hijos
 
-UNICEF Venezuela – Protocolo de violencia entre pares
+UNICEF Venezuela, Protocolo de violencia entre pares: https://www.unicef.org/venezuela/media/1066/file/Protocolo%20de%20Antenci%C3%B3n%20de%20Violencia%20entre%20Pares.pdf
 
-UNICEF Argentina – Adolescentes conectados
+UNICEF Argentina, Adolescentes conectados: https://unicef.org.ar/adolescentesconectados/UNICEF_Guia_Adolescentes_Conectados.pdf
 
-Manual Internet Segura – UNICEF El Salvador
+UNICEF El Salvador, Manual Internet Segura: https://www.unicef.org/elsalvador/media/1206/file/Manual_Internet_Segura_UNICEF_-TIGO_2016.pdf
 
-Infobae, 6/12/2026
+Infobae, 6/12/2026: https://www.infobae.com/salud/2026/12/06/los-curis-y-el-ciberacoso-escolar-que-son-las-cuentas-anonimas-que-afectan-a-casi-uno-de-cada-cinco-adolescentes/
+
 ## Búsqueda 3
 - **Pregunta que hice:**
 -  ¿Qué estrategias puede implementar una escuela secundaria para prevenir la violencia digital y promover el uso responsable de celulares y redes mediante la participación de estudiantes y familias?
@@ -137,22 +131,22 @@ Proyecto nacional: una propuesta de ley nacional plantea incluir a centros de es
 
 Fuentes consultadas
 
-Orientaciones – CGE Entre Ríos
+CGE Entre Ríos, Orientaciones para la comunidad educativa: https://cge.entrerios.gov.ar/wp-content/uploads/2026/06/HD_Orient_COMUNIDAD-EDUCATIVA.pdf
 
-Pautas para dispositivos digitales – Boletín Oficial CABA
+CABA, pautas para dispositivos digitales: https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-RES-MEDGC-MEDGC-2075-24-ANX.pdf
 
-Res. 1473/2025 Anexo – CABA
+CABA, Res. 1473/2025 (anexo): https://navegador.defensoria.org.ar/wp-content/uploads/normativa/res-1473-medgc-2025-anexo.pdf
 
-UNFPA Argentina – La escuela frente a la violencia digital
+UNFPA Argentina, La escuela frente a la violencia digital: https://argentina.unfpa.org/sites/default/files/pub-pdf/2date26-1date/20261027-FINAL-EscuelayViolenciaDigital-Digital.pdf
 
-Construyendo ciudadanía responsable – Córdoba
+Córdoba, Construyendo ciudadanía responsable: https://www.igualdadycalidadcba.gov.ar/SIPEC-CBA/SFI/DGBE/SAI/doc/construyendo-ciudadania.pdf
 
-Protección Digital Infantil y Adolescente – CABA
+CABA, Protección Digital Infantil y Adolescente: https://buenosaires.gob.ar/gcaba_historico/proteccion-digital-infantil-y-adolescente
 
-Semana de la Convivencia Digital – DGCyE Buenos Aires
+DGCyE Buenos Aires, Semana de la Convivencia Digital: https://continuemosestudiando.abc.gob.ar/contenido/semana-de-la-convivencia-digital-2025-desafios-para-el-ejercicio-de-una-ciudadania-plena/
 
-Proyecto de ley – Cámara de Representantes de Misiones
+Proyecto de ley, Cámara de Representantes de Misiones: https://www.diputadosmisiones.gov.ar/nuevo/archivos/proyectos/P70414.pdf
 
-Proyecto de ley Ley EMA – MPD
+Proyecto de ley EMA (MPD): https://mpd.gov.ar/pdf/PROYECTOLEYEMA.pdf
 
-Proyecto de ley de prevención del bullying y violencias digitales – HCDN
+Proyecto de ley sobre bullying y violencias digitales (HCDN): https://rest.hcdn.gob.ar/web/tramites-parlamentarios/render/adjunto/6a68bd936cdec.pdf
